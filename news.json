@@ -1,79 +1,275 @@
 {
-  "updatedAt": "2026-12-17T10:16:15.924Z",
+  "updatedAt": "2026-12-18T09:55:50.491Z",
   "sections": [
     {
       "key": "india",
       "label": "India",
-      "items": []
+      "items": [
+        {
+          "title": "India coal mine blast kills 42, few hopes left for trapped workers - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW5wcWVuT1BMOEFhSnhOYjFSN29ZOG9fTEVMUURRV3lXVEFHOWdnMnh2alM3VC01a1pqLThTdEVxbnRTUjhFZG1XNVVibkFpOVJMV2ZvbDdOVTRsczVLYWlvTUM0Vlp6SU54RER0ekxzMU90SU5hUlpGUnJKY3pCaHdLelozSG9BWDZ2aWluS0k4MllZX1dHa29HbEVlQzVzaWNBdVgzQTVxTlRWaGRLUndlWElIdzV3UW5IUHBB?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 09:49:18 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "BREAKING| Sambhal Mosque Dispute : Supreme Court Asks Trial Court To Hear Objections To Commissioner's... - Live Law",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYWgtejVYUGRHbVZEOUlWQU1ZNXBKZjBjUEFBcmdEcEJrQlFzZkNZY1JVWmp6UlA5RUlpVDFZdFhDNjh5UV9vaTlWVmVxMk9ISWxvTXpJcE53VlRBYlZ6dmxqNGp1OUpVdWdkcWwzUlRDcU5tMnVpWnMtblBieEdSOVlVZjJ5ZnJ6YlN4QWo2czJvMlNHSFY5SnBEUXljNzZ0UXFGZzljRDRpbnJTc2ZMN2dSeThtLTFtc01qaHpMaFlIZHhfeVZQcGQ3MjRWTGhVRFV0VFAtT1JNUWZwczZwWVlFRW5Lel9JNVh1MkxHclJmWHRCUjRHbTdfRdIBgAJBVV95cUxOY2pZS0NmUWFwY29LSWE4TW9mdVR3UFB3aGZFVm5pMjFqVkRYaWEzeVVMNU1GUXdPclBnS0VyWndmS1V3bWRXYV80eEYtT0dqWGJ1b19ndlhzQzdyM05QU1YtREhDbVk2bGRNLVJqVFpIZUd4REh5U2tnMVZGRktjNnNvUzFMLTdrZWVQVTl0aGY4ZWc0cUE4MEN5OEJOMHpLM0hiUmtPdlVyd3I3NWppQXpqTHJVWkhvUlgwcnhuNm5MSTJIUU9wUXpGUjhwOHpTcE9sTnB3T1RiYlN4T0J3Vm5JRzI2cDlwVFZrQzVWZFYyUmpKRFluY1RWNjVaUGZi?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 05:21:21 GMT",
+          "source": "Live Law"
+        },
+        {
+          "title": "Bilkis Bano Case: Supreme Court Dismisses Convict's Review Petition Against 2022 Order Upholding... - Live Law",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUHh5Q0IwS3lfalRRZlJITnVYMnNUcDdQa0hIRnI2R3JqVnV0U0F0UUFoNy1sV0gxYWFTdUhwYWRmd0xhb3VTZU10TGx5TjBOaGdHX2VaQTRtUHAwa095aXByRTRlRDdYQmFtN09xSXM3d0hFTGRLeU1USWNCZElONW1pMzdySFM1b3Q0Sl9FWTNMczJNbkQ3RVEtY2FMYjBmaXl5UlR4V1lwaEE1Z2E0YzY4SVJrSnRKZF9vNkxBU3pKbVh3b3ZaMWJNR1lVcGU1aF91ZjVKc0dvZlZVQmVBQdIB5gFBVV95cUxPVFpWSUFtaVpVYm1lUUp2ZHpsZVE3ZGw2aFFIcXRZaXF0ZzBSZEJjc3pBSnlrdWFoSXpESllXLURaTjdtYTh4b2dFRHB5Nmk3dE9LaHZPY3NTVUotb3htYTFyNEd0ZjAxeUkzM2F3LThybGFjdnhuR0xhUERSQl9rbWh3NmtVQmJaZzl5NEw1Z3VLUUlUMktTbC1xN2c5OHlua2p2NHpRUEkxN015ZXlWM0wzY0JjOVNFTzJDTnp2Z1hFWDU4UWJ1dG1La0VqeDdPNEpzSG14emRGdHFmZC05SkdtM3pidw?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 06:25:51 GMT",
+          "source": "Live Law"
+        },
+        {
+          "title": "Collegium recommends appointment of ASG KM Nataraj as Supreme Court judge - Bar and Bench",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSWN1eDZrQ2ZhdC03RmtKVUlvMmZhRTdhSzhXX3NQUmQ2Vkl3RThjTW1sa1NtRGZ5NXpsWDc4SnRMZE1sNmZWcmpYazl2MFh1WUhHWUVKOGgxWHluMUx5eVhUSEJtR3h6aUNNc3haU0RpemhpVUotSjBWdzVjZGFUMGh0NWc2N3UwUVk1N2pFN0drTTRIN2p0LURLQWdoR0c3VUtzZDV6NGwzdG1EVUNXVW1EbGx2OExy0gHGAUFVX3lxTE1kVkJ1V2QxRjRVNnBvTUEyNGIyVHZvU214enNKU2ZIcms4cFBxczBsb3Q3NHFJc1I2WkxwRW0wM2dzU1F0Y01HRld4enREYVU3TWUtZkJkYS1ibW9mWEF1UGZJRWhPSml0S0VpclM2ck41UHY1WWs3QVA2amliN3ZKNmp3U3FuREtBRkxNbnF0V193Z3ZFVDZrbE9IWm5IZkJnZnc2Rk4tcThsOTBncUM2X28wNWdKR0sydHZzeUNydnVfQTNzZw?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 06:10:46 GMT",
+          "source": "Bar and Bench"
+        },
+        {
+          "title": "Anti-doping bill among 6 listed for Parliament's winter session - The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObUxSQWMzWFpxTG1qYXpBY042bExGMzF6WkM2cVgwR1BNRHppV2QzaUlRTzRud0swYWxvRnF3ZjBWaHZ5ZlU0SjRWWUhGNUxCbDhRUFFjcFY3SGViaE45RkdlbnBlUm1ud2Q3QjBtVTNCZFN5WmNfc2lLWkhqa1Zwa1hXdzFLTjJmcE0tRWlNTy1MUGlVSU8tQ2NwN3I2UEF3MWNBNUlfbVlJRllTTFNUb1FJaURBZ0R6TlE?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 21:21:00 GMT",
+          "source": "The Times of India"
+        },
+        {
+          "title": "Andhra Woman, Lover Plot Husband's Murder By Electrocution, Power Cut Saves Him - NDTV",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaFhKRDM4Q0l6b2tzS2g5ZFo5QVhIemthcDBFaFU3WmR3MThqZEx0dURlX3NHRzR0OS1NbzBRcUNOUGFrSFIxdW02Vk80dEYyVVN1M2xTN0NBSUhfQnVmNXRyT1BLenhGcVE2bTVlRUtoMVZfaWVzR1U0QlNJWlM5TEc0c3AzSTRtdXpyUXZWT1ZOU1lMWmVQQUxqQ2xpZENpRW9KcjM2YkNTRTctZnFnN1dCTEx5aGRN0gHAAUFVX3lxTE5wV0hRM0E3ajlUOVo4YzR1OUcxcFB5dDN3U3hWSzg4VTJ3ZkNaU0ZhTGtoeElONVo4Uk41aFVxR2hpSGNzbE5aQ2FvcTVWUUZoYkdJd1pHeDN6aEFJVDFiX3Q5eXE1aGhlZWlDaTFyYV9QRGIxRjdjdEdNX3JVLVFBNTh0bUxGelRrR2VTX3VudHZRdGlfbVBhQUt1aGpXd2d2YktLOW82OFZNVEtmR1JBem5fcDlKeEdLamd1ZlM1NA?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 08:15:12 GMT",
+          "source": "NDTV"
+        },
+        {
+          "title": "US trade deal will hurt farmers, small traders and youth, alleges Rahul Gandhi at UP rally - Telegraph India",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR3V6d3lxb2U1clNHQmc3RDR6N1lXTGhFb1Z4a0VZZ0UxeWI3dXo0Y1JBMExRcVF6N05FU3hFdXBBaVlPMkRXb1hhWlU0ZW82bFhpSml6VnRiRTU0VUpBSThwbGlWdERaLWZ0aDkxdXRwUWZoQnlNa2pZa3FSc0Q3RmRjb2Nqak12eFJtT253cThlWVJlVXlvWWtzajdDeEdwX3BnLVhuTi1HMnpnNmFpWWwwSHpfalFub2tycGhfMnIyWklVSWI4SnQyWF96UkFPZUhwVNIB2gFBVV95cUxNaWdsMkM1QV9kSzE3NFgzakI0ZUZlbUozYXdtWnotMGtZTEtNVTk1cGNOaGtzdGlsZDl4SzlVWF9pMUNVWEZmdU9WNmNackZIWEZpM053eGhYalRCZ0tpdk5LQ0hHUDZWV0pvcDB6N25vOWZ3NFlzaVIyV0VPd2FuQTRvaEVoMkc4UWpndG5NcjlTcC05MGRxM0ZVOVowV2Jaa05JWkwxMHBmNkpScnFhZUV4ZzRZUnNPRTJlS25EZXFiT2hQSG9MZVg5VW1HNDk3OWhNcXdfLXZNQQ?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 23:13:51 GMT",
+          "source": "Telegraph India"
+        },
+        {
+          "title": "Eight years after Rs 13,000-crore PNB fraud surfaced, Mehul Choksi declared fugitive economic offender - Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMWYyTC1CbER0amwxR0tSdWpEbHBWYnNNQTNsSHJ0VGpPZWtJdHY5ZzNpc2tYNnlZV2hHNTh5TWxNeElqS3EycUF2am5aNzVXYWRWSlVMWGU0S0gzeTZlVWlkQ3l3VUNQS09ybTc3RU9xLTYySVNkQ25mTWZlLVpYM1ZWaXJFalFHcGZLN3NncUt6djh1cklmVDFqTG1UZF84dWFlOTVCTjN4NmRpSklMUC1aSXFNVGtwYWZBR3pIbVRJemRBWmtXRUVwekg5N3RMRXNMdzRB0gHbAUFVX3lxTE1EMUhRbTBrYVZKdEMtQUlhSElHdWlvSjI2bjltbkJHYXk5RW9mc3BaTGpEOUhmc2MtUlhmdGhWV0hDUThMT0tNR3RZaDRCYklqSGVuYUxFS0dGTUNmcUJwaFppSVNiOGRHWXJJQzJ0dTlOZlNTMFFXNFNnZlNlVFJleV9zQjlxa1ZVRDhPLUkxaWtrTkltdG1zOTI0R3Nvb1FVQkdsbkxETmwwXy1TczQ1a19ESXhhejktbVJMVElySHVIdDVObTlkR1YtYk80bDFQaUNzVmZ0eG9hSQ?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 06:47:16 GMT",
+          "source": "Moneycontrol.com"
+        }
+      ]
     },
     {
       "key": "world",
       "label": "World",
       "items": [
         {
-          "title": "Philippine Senate votes to impeach VP Sarah Duterte - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbkFyYW5SMklaMHRhWUJYTjlOQUNFVzdwMEc1d3NhRlczaTRCbEN0ZnB0YkNXRHFjTzRZT29ZYUxVOVRyX3A4SW03aHRCSTRXekxkOEVBOXNXRWhlelVjeW9kZ0h4cU5nNDBMb1hLeEJ0bGl1bjlVVW4zVzRvS05kT2x0aWIxdmxTT1ZyR1J0OThFWUZRZVJ5StIBngFBVV95cUxOcUJHM3YxbW5zbUp1d1g0cVlMOGZjMWdqaGdDUTJpOUc3c2QyT2Rxak9aMERzWE9pTFFvVVpWeDhpZnRYdnNmVGgxMzlIV0dWaXByLUhEbndrckFFNXJYamRlSVAwSk92YWdoXzR0VVgwZ2JBOVM2bXhoLXBCeExnNXRUelJrWWZoUk03dDhBaTNUZ09KWGVwZmJIZ1FyZw?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 09:14:34 GMT",
-          "source": "Al Jazeera"
-        },
-        {
-          "title": "Debt-Ridden Indian-Origin Man Kills Wife, Daughter, Then Shoots Self In US - NDTV",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSElNamRwTHM0Y2xqdUFmYUNlbFFBR1RVdEdwUmFJNDJ0TWRVRWZMM0NxOF9wVjE4Z0tvNGM3eTk0U0prRmFfS0oxNFdOUkNNb2JuTE9OMjhnRTZNY01jSEtCMEtQNk1QVXFQRTV1dXdQU3J2M283TmVMeXhUeEs5S2RPMmUzZnJMcFFPM0xjUEIybXMtZHY4NXJhLUNEOWU0Um15M1luaW1TczJ2eG1qaVhQOA?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 04:58:17 GMT",
+          "title": "Alice Huang, At Centre Of Nvidia Scandal, To Be Indicted Soon: US Official - NDTV",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUi1KWnJBaFJnN0tNS3l0ZGdvSG82TnZxRlVCNWE3OUt5ckVMQXpFcEhRaTRhclNrQmIxOF9YRzVzaXRxY1g2QnVLTzJDT3JBbXFadnN0aG1kSkhhQ3pQWUNIMjBKSjltSkRybmQ5MzAxN0luN3RIUUVVNG80ZFl5anEzbnNpVEYwWFcyVDNtV200Nno5MWpGRmNtaW5xeUo5LVdwSG1CMEV4ZHctTlVwUVJiT0FvSTZSY0E5VmEzTjEzY0tGNnF3?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 14:53:12 GMT",
           "source": "NDTV"
         },
         {
-          "title": "Nepal calls for investigation of deadly Israeli strike on UN peacekeepers in Syria - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZmZYZm5FOVlCNkxCMnMxcnZfWHF3bEpJTnYtWm0tbkN3bFRyUkUtTXZIb0pnRFdEM2pzbklsRlNaYWFkZUl6b243MnpGTmlzeV9QODhuVENLTm5KdWcydHhRZkhIMUlYZFZsVHA5eWJtX1I2VUdVa3hwbWJHOHpSMndQa0dUTllXOFIwQ1dkU193Qk03bUlkZzQ3c0NGQWdjbEQwVWpFemgxYl90U1VCUnpEeUR6WW9hcWpLYjZ6d2Zydw?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 04:40:09 GMT",
+          "title": "Japan's biggest postwar military buildup reaches factories and homes - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRjZhYW9PS3VqSVN3U3hfVDBtd3kyTEdJV2ljdzM2aDRFVUx5bkZQOEpUa3NVRW1oS3ZxTEJTOVJsdTdubVpkWG9iU2xLdjJPUDRzbzBRSDRKXzI3bTlRcVhkcmVyOFBYTURCR0kwY29jMFZzZU4xUkw4MlZmM3pWQjNBazF3dldMU0hSMWhabHRCRnMyQnJuMGUySDZ0cXc0a1ZiNnhkN1dRRjA4bkZjdA?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 07:41:45 GMT",
           "source": "Reuters"
         },
         {
-          "title": "Indian-origin 'conman' Gaurav Srivastava used US treasury department links to join Iran peace talks: Repo - The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQc1RMOWh0dDFLUktzcXJMQjFLcjlKblFuNnNtbjFlS2VxYkNvd09kN0JTc0c4bTRWZEFDY3JRUVVtd2tJMzl0QXpPRzFQN3BrTG02TkNhOFhXclVRaFlVSlRRV1kySWdkTkJrYzg3cTl6dXlIYVFTSmkyQlU3ZTlMeF9UNjhCUmxPTWt5SmUtUXdTcks3eXBLWmFldUhaS1dzaE9ZYUZBRDFRQ1poNE9ocTZSanJoM0U2SGtNdy10aGctYjBxdDNDbi1DMFhXUVdHdldSSU1FU0I1TDFzem9vbHNKNmRPMXZsdWJBaDA1OWRiR2g5MGNzdHlpdU1YMWU1YmxLcFhR?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 03:04:00 GMT",
+          "title": "'Who could beat that?' Trump backs Vance-Rubio ticket for 2028 US presidential race - The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVFBkejNGU0VhWXJDTW9WSEVJUHlTSlNtNi0ybUdUVUhIM0YteF9CVWZkanFldkpFT1FxUXpudmZnMVZKMExyUmJfLWpScFIxWEhaOWUyMmozeUJrbC16NWZvMlhLVnJORE4tVXV0Rk5IaDVmWDk4SEJrWGQ0VzhTeFBWSkxLWExoaW9FWnFrNXlPU05CZTdjN2tQdU90eGVVX3VDYWxQeS1JTi1CdVBLM3hjWFpYY0tmQUhrb3E1NGJ5YVprRFNyYnV2M1ZXUHhPVVNRSVdGSnZwNFFiR0huaWx5bTYtQQ?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 01:47:00 GMT",
           "source": "The Times of India"
         },
         {
-          "title": "‘Nonsense’: Zelenskyy reacts as Trump says Putin wants to end war but Ukraine doesn't - The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWVgwMW4yYU9SbEVUUHlwZ2cwc2ExWl9sSEIwNHVneHE1Z3NmQTdmS2ltcEcxNzBlZlhLVlhKblozbEZTV0p6UUFBdVJBcERiNWdhNnJ5RkFqdXFHMGZsWXFhNjBRX1pDc1BOT2hOWWZxb3g4bzUwZ1kwRlNTS1RuVnlVeGcxLXBtUTdBd28zY0lfN0ZqRXExeUZST2toaUlXM0tPY3pXbktBUkdLRjAyWWNPVTlzMFJwMl9tdFdNUzVTZkpqT3BvUmt0UHFQdmx1UG5xSEcwdVZ5bzYyeE40THVCb3VBbE9iV0duMQ?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 00:22:00 GMT",
-          "source": "The Times of India"
-        },
-        {
-          "title": "Security Council fails to break deadlock over next UN secretary-general - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWHdXZ1Z1d3F4eV9HbGVjS2RaQVRQSVhjU2JHcEh3X05LMlFoVmduSUVHSTlQODY5ckp4UWQ5QXJrbXpVLU5HemQ0Mm1yNlpRWEVLZDQ4SVJPQ0pZYXh4WUxYdUFyTXpuNUJaRUNGMUlvMzAyRGRWTnJFM3E3WTdta0phbEVqTFkyOGdKek5EbnN5RFRwbjVUaXU0cjIwcUdSR0xCekM0WFZRa1BIcE5rZ1JKVdIBuAFBVV95cUxOV24zZlF5a3k1bzV3eTZLMHBBejFnRjZxZW5OdlBWSXVlbEptMlVkR2VoWUhBVE9xUFlFNk1fWmVxb3Y1eXRTdHhQRGZQbWYta0NMX3BYRFFZX09JbTBZMkpZeDJrVV9GeURUMlBzbFo1YlgxYVE1RWJhdGVLZlZiQ01oTE5jVkE1VkhpVDVpQk54M2RBc1hQN1VrQm5FQlV5YXRMZVd6cnpqcFVucGQ4aTRFazB2T2Q1?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 01:50:40 GMT",
+          "title": "Luigi Mangione to be sentenced for killing US health chief: What to expect - Al Jazeera",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOenFUR1NacFhOZ1FLUHZCTWhGM0oxNjZwVUo4ZFY5SUZVaG5EcjN5MHgxaVFPUjRxbmY4NklzOEZZZWtZN2NvYUkyTVRnYkwtRW9JS1FqYmpGeU5WWV9TQklfU1hUN3VlZEpaMnpId2RPSWdhcFVCa0hLTUEtazJMZTUzSnBhLXBMbnJ2Y0VuVTlmc3h1X3JfTTJPYWlIZmkwMHRobXhxZFdnMnFJSzcyRnNsTElmQdIBuwFBVV95cUxQUXVhYkpoNjBOMzk5Rmg0ZEVSQ25kWGlldHE3UENIdDJoX1dnWVdNY1pSeDBFR1ZOalE1M0Q2R2FaSTUtWmVqUjZiOE5nTjJsRDhwZUpvMWhNTUlkN3NqMFBISmxrQ1Q5NHdxNm9Vb3FpdnFqNmsxN0xJbXJRVzVBdzlTT3FXNUZMZlhYTnJKLUthWnVsX2J2ZXVPTlFRTFV1aE91RzBlUlZIanZNZkU3cm1sc2hnUG9kc2NR?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 05:07:17 GMT",
           "source": "Al Jazeera"
         },
         {
-          "title": "Canada spy chief says threats rising from Russia, Iran and China; does not list India - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWxqVUhBaHpfdXpLOVlsU2FkbzRhb2FYSHMzRGMxOEI4eGNPSUxIT2JMVUw5dERtc3lEdFh1RzF4cEQ0WFEwRlhoSm5Rck45RmNUUHZQTGdHTDJzRjY0a2IzS1htcy11XzlZSnRFMEVmX1ZtQTJNQnJMbUhmOWFJZy0ybDJIRVpYWXJPcUtDUy12TWNZdHlsX3hkTUNKd3ZGR3VvZk90RWVidDNMOTItcWRaNmg4cENNN1cyOHNRdw?oc=5",
-          "pubDate": "Wed, 16 Dec 2026 22:59:15 GMT",
+          "title": "Grabbed by neck, bitten: Pak media tycoon Salman Iqbal accused of raping woman at US hotel - India Today",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZFZCcjBMMDY3SXdPRjN0enVsc0JVOVJHblAxZEZfcDl5T0tNLXBwQTVCTGs1N3h5V2daaS1RbDUwWWxLbHhqUUpic2ZwS0FOcTNDSnVEbm1wZjN5eDhGdTBzRVlHazQ4N19EQ3pYVEtncHVYOGl2dmNsc0JUTi1MZUw4TDhpNUVWRy1PUFpuTGRYdU5pdlh4LWUtRm94SnZabUZEWVppZFkySXRSMUNCQU5VWTZ0YkR3R0tJbld0WkZZNU8yRHdXLWY5Wlh0Q0pUam5Ra2VpTEt4VVJQanpELUV1Tm1PaXB6anVLeHY2elV1WnF2LWlEVzExY0hOSHpGVG1j0gGIAkFVX3lxTE1GV2l5dGxFbTNYODd2VEpHQzROSzlnd0hKbWdnYW5NSjQ2a0loU3NoZjB3Z1pUMlphc05xemptNHoyVGJxN1J0QTlZc0tRN3lseUtQTGZDTUtGc3d5MlcyaW5QQlZZeWo5OUNOaXNNeWJoODM2d3hXX1c2VTZYTXlrWUplZ1lGa3JhSHVhMGlIVVpyWW54eVoyOUlWeGNuM05tWnN1blVlM3ZGUGJ2MnhpQjhaRTJLdEFfVXNWUTBRZ2cwRnVyWmNRRmJSZWIyRGI5QmlqeGdXN2xLMnY0RHdkaEc1eFNFOVpnYXNfQUZBNms0WFFxWFZ5UEhsUl95VUtvTDBLaFBUdw?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 03:18:08 GMT",
+          "source": "India Today"
+        },
+        {
+          "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria - Al Jazeera",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSEpCclU4VzlrS001djB2UjJWX3ZzdGU4MmNKRXdRT01sU1hDcmpUbHpybjZxRkUwSFduUVNBZGtidXFsaTVPZlpJRWVZLVg5ZVpTZWJxaGFnckloSldseE1oNEtLa3BydkpZVXBnNGxkNm4yX3ktZUlQdmE4SHdHdUFoSnZyU1ZsbUk2TmdKMFN0SVlGRkV6VlNJclQyRmJWVzZuXzZuNTJRZVRUSEtURlpIZ9IBuAFBVV95cUxPRUppVkdoclo4VVBMVjhYM3Z5SU1saTRBZW0yeFd2RlRKVC1GblVoR2lUbXBwYWVHYUw0VXp4eVdOdXhHSkQ1YUdJZzJScENHbnc3RTBNZG42R3JCSmdwMldaSmRxbWVPWUhEQ1pRV2xmYzhOSGxlTEhPV2lwT3loLU1QMkoya3FTZmpNV0NsQlJxaXVraWtxai14aXJkZGRua2phLU52RGd6UW11Y09ncXpHQldCMjcw?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 08:39:28 GMT",
+          "source": "Al Jazeera"
+        },
+        {
+          "title": "Michelle Obama Reveals Daughters Malia, Sasha Advised Her On Vibrator Use: 'They Don't Feel Ashamed' - NDTV",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdkZvZ01aZ29XOVJjeHN5aG5qOXc2aVFmMlQzcDlqM2pSbV9NSktwYmJRdmVmblJCTnJXZlVLcS1FQ1VON3pOTHFNUHJnMWY0TnJXZWJTeXRFMV9pa0E4TS0tang3OXlUOEVWMGxJMFZUNElIX0JCSEdNVEQ2NjJrNXB1MmpraWpmdzJfMFl3NHBMSXNYV3QyTGJxbGtIT243RmxwdzBhc1NhekF6MzgzRWRETkNtYzFiQ3lpSng0MDJoX1M5OHdVcVl0UXU4Z9IB1gFBVV95cUxPMVhxOG5ONWsweEl3S1pacVhObFd1MWpINmtXTlB4RlE5NXhuU0pZckVUX3lvSnNCclJkYnRPNmJOMjBGV2d3Z2dTQzVsbjRPUnk0bk12bkNTM1lzSGhRWmFkdDhzcnhNZlVVQ1NKOTIzU2w4UkZJb2xEVnViMHA0MUJnQXd0UTRXNk14T1ZGOFlhS3EwNzk0MnRicUI5djFZNnpSR2lGNnhsck5NSW1iUU5lZXFkSVlSWnJWZExfRmNwQnZQRXJneTZxa1FydGdLUDJwei1R?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 05:48:52 GMT",
+          "source": "NDTV"
+        },
+        {
+          "title": "Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZjdGYVFpeTZ4SEptWGdFM2c3MldXVGhwQk5Vc3dTbXE3WTRqbGtEWTVxZkZlQkRUNVhrU1p3eU1RTmRsRGVCQ05IUVdEUnNZZG1iRkxKcENyUEd6RHZuMzVfbUF0bFlWNHJENXVIODlOd2FwVTZzQ09zX2RtajhBNEVWd1JzZ0VlWkF3X2MwbC04Z0lENlhycV9idktCUFBYMXZ0aEtyaDRIMnRibG11R29aYUZZaWdEako4aUxn?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 18:39:28 GMT",
           "source": "Reuters"
-        },
-        {
-          "title": "Trump vetoes Epstein files bill: What happens next? - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeS1OZUtqakgzaFlwa3hNRl9UeFpFM2J5WkU0RjNFcVAtRE53Q3plT1BzWlBoa0dRcjNrRFBFR3RJbGlTYnBGdV9mdGZpSjdzMDBRVlFoQVJqM0xqZU5HVnl0QURrUVVqd2tkQm9teGFCdG5TcHFVeHJwd1hIdmQ1akJodmRfTHJieDFvSHZHVUJMS2V1ZlHSAZsBQVVfeXFMUEtWTlcxbkVONFJqQ01OemNmeFp3NGZ3QmZMM1hZM1lQN1hOYV9kT0tGbDczaHZ4S0VFY3hfN2Z4WnBrTWJNWlZMVHRQWnJwUDBDdzNfQ3dsTTF1QVhseVNqMGMtcWZDdVpTRVpoVjU0SWxCY1JTRnQ1X2xaU09wT2s2U0ZNVGI2aXpkZ29kV2lzcXBMYjJFMUVLXzA?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 09:28:43 GMT",
-          "source": "Al Jazeera"
         }
       ]
     },
     {
       "key": "business",
       "label": "Business",
-      "items": []
+      "items": [
+        {
+          "title": "Mercedes-Benz cuts prices of imported luxury cars by up to Rs 65 lakh after India-EU FTA - Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd3hDdVNRdFk0NU1JTW5tdk9jbXV6NGVQWGlnYkFDVGc0WnpQbWJZZGw1S3VzalQtTGM5M2tPeHdFMzljOXE5UG5uVlVQVHotQ09NT3BfZ3RCTzducG8zZ0lCck1zbEpsMGVrelN3TDdXbDJTYVpCdVdudmc3Sm9kTU9xNTlweWxmSV9mbTFTQVhfRmExNUhpbkx6T3dINm1TWm1XakV6aG94bzYwUk1UR056OVFOdUI1cXBtaGphTzJfTU5HZXdnb2pFSTRWck5tZ3RHdlV5Q1ZzLWxiUlNUcmxsbHbSAeoBQVVfeXFMUG80V1FfTm82NW9DNjQ3dndqTkdfWVN2SnhCXzd5UXcyM1BiM2tJWkVCX0tjSTdWUFhIbFJHYkFCTmppT0hfa01xUkRyU1hveXg5WDBfMXgzWm1PanV1NGl2Vjk1Z1B2cWZYTzRWMldTWEM0bmpxRExpV3RkbER4SExiQ1ZCZjAxTWtrVDcxZ3YzS182S3hrOEZ6ajlDUmFvR0Rnb3NxZkhVZ1hiWFpwbnk0UEFWWW0xTjhGVFFCQVR4VjdTTkZVNWprSklwYm9fMGVyOHdseHhSSVd2X2MxV2NOdGVueGg2M0tR?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 06:42:28 GMT",
+          "source": "Moneycontrol.com"
+        },
+        {
+          "title": "PSU bank stocks rally up to 3.5% on proposed FDI limit hike to 49%; SBI among top Nifty gainers - Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPV29IZWk4Mm1hSFR3SVlsY2VPV3hVaHpFYWduZ2FYcFJTQ2ZiUkFfVDhNeVBrSWdpb21Va1hVOXdIWDRXSWRJbHJOM1Axc29ZbmcxRTZmMU93bTJGb25Xb0QtUHBRZE5qc3JfWVoyRnlwdXNXLWdZWTl5Wk11clBzdVJwc2NqeXQ1X3NLWnJubldCQWFaMDYyNzJjSHVBcFcxLXR3Nndwc0FkeGo2ZS1NOWxEd2ExQ3o0YUl4MHp3bzcxbVZrTEtJT2t1dWp2YmwxU3pBYXhuQk40QWtzTkRqaWtMY0xHbDdvQVVET0dR?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 06:26:55 GMT",
+          "source": "Moneycontrol.com"
+        },
+        {
+          "title": "Atomberg shares extend listing gains to 49%; should you buy, sell or hold? - Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOd1AzVDVIN2ZsMmhPWTV4S01VRXNoMWRWeC1sRHBMajdPVFgySEpNaUNQSVR0TTJzdERKTUNfWHBsQ3lpZTZ6SFZVaDlISllUSWs3SnkwN0xpcnlmN0wxelBsaER2X3RVMzNDODJVRjZqeTZnaGkxaVFpdnVvRlVXZGh3Q1hoYS1rMVVoZGZuaURwcG05M0Q4QWxmVW9YV055QmdHY2pkb2JjME52aXpvOWpmeHJfQWZuVjJtSWlwUzhkSnBDclBVOTdrbXA2TWRHUzlBc3NHaDF0blRBMEtmUktYRWc4ODZHVWlkWVVKRHBvQzUxTlJkUGlnQ2x1MEZsVkHSAYcCQVVfeXFMTlltcWN4Qkw1NElrNEVkWkJKZDBWWGV1SkV5b1NHMUtacVczNE5vWmExWDE1S0JpTmRNc2NUb0tyajdiOXgwRkFmS215ZldlTHRrSE50dHktRU1DMVRZT2V5dG16REJiSVF1VnJvQnJnTHdYVEgyTmYzeDRydDI3ZmkyT0lHWVNDOEllZkNHLVdrS1Q3UTFWOGZ1Um11NEJJNjNrMDRfWkVqMWV3QWt4U0thRkJnc0lXa1J4MTByTmF1WW9uZlExVnNRWDlUWEhzb0xaZWZlZWFKS1RUWUtScFZucUJoczdSc2lObHRwWlQxZFF4NzlsNldwTVBSYkNjT2Ftb0ZRSDg?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 04:31:11 GMT",
+          "source": "Moneycontrol.com"
+        },
+        {
+          "title": "Stock Market Today Highlights: Sensex, Nifty end flat after trimming losses on banking support; FMCG, Pharma end in green - BusinessLine",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVE5xZ2ZLMmZFYWEwdGZOdndpa2pCa2piaklRRW5ONEt6NVRwQUUyWE9oOWRQVy11RG1UeGd3QklQUUpBOVIzeGoxV0xrUHF0UC1kdlpKWjBicW9qQ2Q5cmVJWXE2YWJhZ2VfcGp1V3R3d3pDNEF0QkR6dy1ONjUwMi0wYmZZTW94NUVwOVpuWnU4YUpMWVE1SU5iaU5oYndLT2szTUVqLWF6dmtPLWY3N1JrRzNGSW1IVUZ5RFVTZ3hnVl9Ecklz0gHOAUFVX3lxTE5sWEtsLXVsYTI4c2l1dE1STkJRQ0NvMzdLTXFrY3JHWXhlTUxrTzJRSVoxSEg2U2FEVUphVjNzVWZjeHl4S0lUTThKYWJpTkk1MXV5azNIUk5icUU2Z3hQcndFNGxJNVhISUhVa1hObXJuNFg3cGJuRk04NzNNT3g1Y3BnRzdxZ2RCMU93aDNFVWxZb1k0LU9zREowY3FuZkE0ZTE2Y3FuWVhPM2FRU1hBd09Pd1VCWFJycjZ3TUc4TUxPTUlVUzFFVEZsU1Z3?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 11:12:00 GMT",
+          "source": "BusinessLine"
+        },
+        {
+          "title": "Ueda Speech: BoJ Governor discusses policy outlook after the expected interest rate hike - FXStreet",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQazBWVWxXOUFMRVpmbE1aT1ZSbUhEaWZJNVc1ekY1bE5ZRGhneWNhWmtscVhIMjZIM201NXpiSUJUcjctaU15NlFoclNpZ0NlcHU4QzYyRHFERk1nVFZhM01CaUotcWRQdXMxN3JxN0wwR1pHeXA3VzJrZmRTRzFWQk1aOGFzTjVTbVlhMm1ZSFhmd1FTMDhJUkN6c1U1dUJ5N1RQTUk0SXhtTGVwNlVlR2V4YVNpbVoyNm5GWFIzMlVNNUtO?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 07:00:53 GMT",
+          "source": "FXStreet"
+        },
+        {
+          "title": "Why Oil Prices Could Remain Stubbornly High in 2027 - Crude Oil Prices Today | OilPrice.com",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU0JLM2N6NHFNVFA1Yk1DUVpJSkFacV9heW45QVhheGoyOVViOEZHUHZHbm5mV1pVVHE1cU9heUFsc2JWZ0d0X2NmU0tRenREZVdFdnFWYkRad1Q0cHl2SGdpQ3gyZklibDB3NEdVWlBlSEpJZ2dDUW9SeWk5MXVtYzR4NEhjQ0RPQmhiTG15S2dkMHlFX2lfWXYxT1h3dlBYRm5ybk43TUFGUjTSAbABQVVfeXFMT2JqYVMzUVNDZGNKei1rSmt6WG1lNHNoZUhrbE01MTBnRVlJVUh1aDZtWWx6RHlLb2NPeVlXbUVnUUktclJPSmFmazhUWTBaWTZoRGhrcGtpdmF5SXlwU3luRUxuRld6cWg3MXBuNDA4QkpNWjRTN3kzWTJTcTFsazIxX0dTTC0tQVBJMmtaeDJEamxJbEdja1VxYmVzLWVyMF8ydUNjY1hORGc1b0FPLUg?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 07:30:00 GMT",
+          "source": "Crude Oil Prices Today | OilPrice.com"
+        },
+        {
+          "title": "TVS family dispute: Madras HC says transfer of disputed shares subject to its order - Livemint",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdXM0UjJBSndPdDkyT0lxUTJwT1Fnd2IzVjVTTm92LTBkMTRVM2JTdnZGNURMZ0FjZHJNdDhYaXQ4c0lNellTbThQejY1bmZNWVlMbHM3eF9DN2xZMG9qaV91eTBidTBoa2xyc0hNVUN6bU9XTVNRbHdHeGIwNHY2cmFma1ltUDlmWl9fSDNRZTU0YjJHbWVEaXFXSVlNZ3BNazk5amlB0gGrAUFVX3lxTE0tNS12Und0WnR0VUhNc3NJUDkzUWFPcW5Qempna0E1N19MSHBySzlzeXNoYUVpeEJsTl9INjlLVmxUSXBFSE05c0pVaWhuTnZoMXBwYm9FWEFXTzRaRVNWaDc1UlNDNmJJOG9fc1luem9Ud2NPWFZ6cEJlZXJraW5LTk16QTY0TFJtR3F2dDVFTGp6aGg3V25hZnFRdHFoWnFEaEt3VFBhV0E4VQ?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 05:49:14 GMT",
+          "source": "Livemint"
+        },
+        {
+          "title": "EXCLUSIVE: India's Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdXIxYnpIcHhZd2tIR0tOdzhtNzBod3NQa0ZfSFM1eDNmcWozUDVRbTVOQWY1RGFhbmNzMUFZWW9OTUZmajNvek1KN2pKRW51TXNRVDVCUlgxNUY0U0k1Qi1KNTluZTBYVzlOaHF4eDRURmtSbjFQVmNUSXNYUEFIMGd5QmdKYTl1Tk1QV05teFFNQkFHd2xWb3YyaFo1cnNnZVVhbEkwbFptOExyck1JMmJTYlFPRkVIOGw1MDJfZUJJNmZ6?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 06:41:46 GMT",
+          "source": "Reuters"
+        }
+      ]
     },
     {
       "key": "technology",
       "label": "Technology",
-      "items": []
+      "items": [
+        {
+          "title": "Strava’s new chatbot will discuss your fitness data with you - ZDNET",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBIbzNfZzVkb3Yzc2tYMHBoTUxHb2RvUzNJbUNFTHNhMktQSTR3VE1EXzlMeFZLYnBXYXE5Sl9KQ25SY3dfQ3F2blpFOHVJLUQ2bkxTNlctdE9BcFBROEppS3pRU25iZm9oeVVFdGNuTTBYZw?oc=5",
+          "pubDate": "Wed, 16 Dec 2026 19:47:11 GMT",
+          "source": "ZDNET"
+        },
+        {
+          "title": "2026/27 DBC vs GG Match Squads | ILT20 Sqauds - Cricinfo",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYk10RGIybk85RnA5VzFEd2M3QXFFZEpLM3podjRTa1l2dGYteWZqZFRuWVk5M3FGYV90UXBWQVJlazN3Z1cxNkxjbUpDcVlEN29jenhFdzluOUZtT3lLWWhETUg1UlBNM1QyQ1QzeHVPZEJveloxZEk0d1pTdWNJWTZYTVBBeFQ5aDNwMW54bjZ4dEdOYnZabC1NeHk5WE5KRE5BUk1xNTd3N0p1ek9mbWVIT2JSTGFTd3VyTk1yYWEzZw?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 09:09:45 GMT",
+          "source": "Cricinfo"
+        },
+        {
+          "title": "GoPlus Security Warns of Five Chrome Flaws With Crypto Theft Risk - www.tokenpost.com",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yckZCbS1TMUliaEhVUTB5Z3pHWDBwM2NCaU1MLTQ1dGtWZEs3dEZNSjVOQy04RTZmX0EzeGk2UFJYcDdVMjRlTDM5NHVzSTUtd0loLUNqbC1jNE0?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 06:44:39 GMT",
+          "source": "www.tokenpost.com"
+        },
+        {
+          "title": "Vivo's new mid-range smartphone with Zeiss camera and 7,000 mAh battery gets wider release - Notebookcheck",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUWdVMzNfeDduRml5WnFDQXloempkSkRCeF9TcUUwSEloZ3lUWGx4b2dsVUs4WUFTQ1cyYUJMNDM0RGRkUW0yVzd3bWRrOG1aaXlqT3V2OVRhVnVoQU5WczBjTUQyaUdYY1JLZXQ1U3otamc1U2h1TF80b2FGTmlyY2FVSTdQemxjMHJWV3cyd19pakx4LXBEQWI1cWhVajh6eHdXME5kT09nUkJxRWNNcUlNYXVCT0JzRVNYQmZpbTh5b1RtTFdmODJma3VYajN5?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 04:52:00 GMT",
+          "source": "Notebookcheck"
+        },
+        {
+          "title": "Stranger Than Heaven gets playable demo for consoles, offering story prologue in 1915 Kokura - AUTOMATON",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOXzdEcmkxZG5DODBLNGxDY0NSWXBHVzVTYU1UTl9wWXZuMHc2SlFuUzBENG9vREVISldVYjQtQWp3Tnc2MEc5OGZKbDB5d1liN01yZEV5Z1E5SDBhdVE1dVBFaFI1cm15RGJSVU9BaDFJS0s1VUpQNUFIcDBzUjFrcUFuRVVUZnBSMUxwWjdQRk8tenM?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 04:10:54 GMT",
+          "source": "AUTOMATON"
+        },
+        {
+          "title": "Google launches Gemini Live 1 and Gemini Live Duplex 1 - The Hindu",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc1ByZW9vYzQ5T1Z2YjNBUWg5VS02YUREUXBVWG9CUXBMdUYzVUkySmNKN0xwcTFYc3o0VnVIVE9yZnk3NEpMdWVhUFh3MFNYM0xMNEhKRVFqUzBJOTFsNmxocmxPOWdESVlHRWVqZTFsUUdhcHJpbUlyU0drc2ZMSV9VZGd5TUhDQzRmVTRZNDEzM20zdG5yX1dmc25RRnUxenlveF9IazVWM0p2LWhZa1dIT3JJUndEMTZV?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 06:54:18 GMT",
+          "source": "The Hindu"
+        },
+        {
+          "title": "Apple's Self Service Repair program expands to India - GSMArena.com news - GSMArena.com",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xMDk1bVFwMUxEM3NhWXJWYVh0MjhzZ3dTMkZVTFJ1Wk5HbkhCZ0N4eTdpZVRHdEZDUjV1U2tRNl9ZRjgzVlFvVVFKLWZhTmhhUGVSMmdWV29UUlRWN2JnaU5rWnpmLUlkYkpWSUlSQi1nd1BSbnhLZ1VtRdIBd0FVX3lxTE1FU1N4V3BFb2xSWXRGTHozUXNwN0d5MjktSnN3MlZkSWNRZVN6MHRYMURfUktFd0lTZE5lZGxKaHVHV1p2UU5nOWFrUGlFTnNEUVNhNHZWdHJBejhMQmFKOTl5YU5aMGxtN0dWWjMxYURkdjJJM1dj?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 19:02:02 GMT",
+          "source": "GSMArena.com"
+        },
+        {
+          "title": "PAW19 vs SLW19 Cricket Scorecard, 1st Semi-Final at Dubai, December 18, 2026 - Cricinfo",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOREZldnJHaWhDWDZmbXR2cTFjSkk3Wl9vRTQyVFF1SVdOakREbEphMjRzMVAySGRzSkxqTzE5OFVvWGV1YTh3SXdqM29lOVBnc3c5c05ZR1BWV096bEdONVdDQ2ZaZE1ZMUJjYWJBWTFGLWF2TXVzYmRWME90VUpfNFFmTVcyaWtVZld5R1ZOME5vX2liVjdjTHhMeXJDOXYycmxKOVd6b1h6c0ZDWGJrTF9qMWxVQzczbm5paW4ycWFwTEczU2d2RDRNeEF5UWlGd3lLZG15UUpXTHQxNVlrZGdoQWtuMzBaMEgxdWMwcTR2LXVLQllxQk1yVGhLZw?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 03:56:36 GMT",
+          "source": "Cricinfo"
+        }
+      ]
     },
     {
       "key": "sports",
       "label": "Sports",
-      "items": []
+      "items": [
+        {
+          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos - Cricbuzz",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOclp4Q2hPbS0xT3NHeElrU20weTRZM0U5ZjVkZ1l6QWNNQkIyRmhkT2hrSzR1OEtFWU5pdUZlYmNqZmxRQlp0blc0VnhCU0JETk9YcGRwejhYRjg3cm1EemtGQWFKWnA0VHJWM25FYnZ0bkt6Z0F4X0pKdEkxYXJKeHFRMDQ4c0VKX00yOTFKYzVNaU9lelBr?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 07:53:38 GMT",
+          "source": "Cricbuzz"
+        },
+        {
+          "title": "Kieron Pollard ends playing career with MI-owned franchises - Cricbuzz",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWl9uMkthOGF4MUw4blpZSTcxdzloMWZGMXAwQnp3Q1p0OUtId1JQc2Fqb2hTMUNzWXVsUnlOeEFEVXpScW16UUYtRlVFa0p1a19CaDVoSC1tREMxcGhWN0lfN0pTd0xPaXRLRmg1NXR2Z0NoRW1FU0IxNF9TUGFHUUFqUlVfS1pUVzRibklIaWh1TWRMdXJhaFVSOXM2Wjk1d0JEMHpCTQ?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 02:36:22 GMT",
+          "source": "Cricbuzz"
+        },
+        {
+          "title": "No Stalemate In Love: D Gukesh's Pictures With Hungarian Chess Star Kata Karacsonyi Stump Internet - NDTV Sports",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcW5uZ2lZMnMtTDBKRHZNUllVaHR4VHpyQ2l2WHlnbXd4NC1PVEdDVkVMZmRjOTc1YkhXQUxITWFMZ0tuRDJuRzhyS3hIWEwwU2FTX20ydDVyczdHOWRNN0dJb05FbDZvTklOZUJHa1gwYnREUGtldWhuc0Z6VnFQUkZxRzdBMWdnUUZRVXE5Ykxic1RfQ0NLY3RfcW55TnEwSG5zNjFRTDEtZGFaVGpQNkQ3b3ZiU0xsT0JCOENad3hUUQ?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 02:05:16 GMT",
+          "source": "NDTV Sports"
+        },
+        {
+          "title": "‘Grabbed her neck, bit her chest’: Pakistani media mogul accused of violent rape in Las Vegas - The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNM21qUm03YmFRUHlfTXp2U3lVYzhyRmktRnd3VElobWlBNDc2ZnZxUWd4S1VZUEZuREgwRXlQNWU5bkVZZjQzUUR5OVpPZWE2NzVKN0M5Z1BHcUkzdFR5Vk5WN1k4dHRGZG1nQlM4bl90aGh6aEJYdFZyTTQ5OFVncm0tRGpRX3U3VFdKQVE2YnJhNTRJZFpfcWw4WWQyT0FiOHZLYmZmYk1OWnRmaG5tTDM2dEN5dW1JNExvMElYN0lyNzRQRTRqQnFhYTJTVUwzMEloWGlyMjVxUndSQTFLaUlKQWxYcVFzWUFDZWRpeVl3NjZwd1JSMnRR?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 04:19:00 GMT",
+          "source": "The Times of India"
+        },
+        {
+          "title": "Netflix wins US rights for 2030 and 2034 World Cup, FIFA confirms - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYjBDX0JsN0w0aXZtbXlsSmcwTXQtSkpTbEZCd2lCYmJ5enQwT3BaSE5SeWRMVjIzWkxoTXJrUGF1SDdoQnJ3Q1lheXZ6MlZSQmJ1NGhDdFd3am1PcTRtSkNfLThkVXQydEhnaGZQUE83VXZ0SW1tZDlsaWhhSGFOc2VKbHFmTFY5VDNSMGswdWNJMkdfNF9taG9BM0xNWUhoU2JXbmNQempjZw?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 22:07:29 GMT",
+          "source": "Reuters"
+        },
+        {
+          "title": "Latest cricket news, live scores and video - Cricket World",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnhHaEc5TzhrQkY1dm9CZWJTck9GRjVxZUFkWXppclUxNGgtc25KRlloTU4tb0l4TUZGNWpsQm9Ma3lPNzBic0pkcHpPaU9JRVpxY1FRelJUNmxDbEFNd3FSRUVGU2tyRjViM1VVWkw2dGV3YkFVSHgtTEVoSGpucEUzUEd6V3RHS3VqNXZhRy0?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 16:49:09 GMT",
+          "source": "Cricket World"
+        },
+        {
+          "title": "INDWU19 vs BANWU19, Semi Final 2 (A1 v B2), ACC Women's U19 Asia Cup 2026 - Commentary - Cricbuzz",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPXzhkR056d2lSVlUzejBxRnZjcFUtY1A1UUxMRHNXNGpuWmdteWNxSjM4QWYtdkNyaEFaTEgxVmZldFVyNDF5OUk2U210bExIMEUtVmNUZjFlNElnbjQta3M1WHlyS3dtNkRIaHNRcTBTR0hJYVdjMUh0U2JNSExldVFDNlp2TG1wU3gzNDZJNWp3ZTNDV2hJaU1oRVhFTUZTUGZyTVJfX1RFNEswXzV3elVnNzhMODQteDlXaQ?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 13:14:35 GMT",
+          "source": "Cricbuzz"
+        },
+        {
+          "title": "'Nothing is as important as IPL': Parth Jindal backs BCCI crackdown on overseas players - The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWnBXSkVxQXBidGEtcVhmenBXR0ltdXQ0ZGxlNFpEWGpvanJDLWg1djNjc3Ytdy1VZzNqMW12QUVib0pYOHN1c21VTDd2SGp6UURTQVhiaURoWE52Si1Ud2VYeU9ySVl4WWxGekNfaXZlelFHTElRV1laX25LR1lxZWcxY0g1OHFweHNCT2ZXSmQ4WnZ2ZjRXaGRzc2ctMElseDlJWW01RkZLMW1JRTR3d2dUQVZQNWVFTWFLUjB4bVlTOGs4RE1tMmMwajRES2xPMHNHNXgtcnhpdHlxYXBFTWNVMkpMd3B0SllndVZHTnBHVkZ2eW1BbTF30gH_AUFVX3lxTE5RNGpTS2R6SzNJQmZIemVRMUJTOHlLWjdIbEFMNXdNS0g0NFlOdUhvYTRTUU56ZFNMQldGcDlLckRsd0NiQy0taFBvbEt0dENqRDZDUDA5WnozYXFoaEdfX1VuTy1vNEVCQk02T3MwZExoN1g2LUMtWVlCSUNCSzl4aUxUWHVGX182YVEybXBrcW5tRHVyU0hJR1ZKMmtvenk5SDlDLUlqUGU2cGZIWThWdW9IRE80MzdCV0hjYnFaT1AwaFEyVVJwY252Ykp3Z1J6NTB3cWlUU0s3c1JBN3Q1RmFHUmhHc0VEbEZibm1ra19xa3I5WHVQR2k4TjZxdw?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 03:00:00 GMT",
+          "source": "The Times of India"
+        }
+      ]
     }
   ]
 }
